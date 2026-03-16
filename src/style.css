@@ -1,5 +1,9 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
+
 body{
-    background: white;
+    background: white;text-align: center;
+    font-size: 50px;
+    font-weight:bold;
+    margin-top: 200px;
 }
